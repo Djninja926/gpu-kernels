@@ -18,3 +18,9 @@ Newest entry at the bottom. Each entry: date, what was done, results (with numbe
 5. Same for `rmsnorm` v0, `fp8\_quant` v0, `kv\_cache\_write` v0.
 6. Run `python bench/bench.py --kernel all --label v0-baseline --compile` for the first full picture.
 
+## 2026-12-21: Residual add v0 learning checklist
+
+* Reviewed the wrapper, PyTorch reference and tests. The 4 token counts and 4 hidden sizes give 16 cases that require exact agreement with PyTorch.
+* The kernel and launch are still unwritten. No GPU tests or benchmarks ran on the laptop.
+* Next, trace a small example by hand, including a partially used block. Then write `residual_add` v0, verify all 16 cases on NVIDIA and record the baseline.
+

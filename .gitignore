@@ -1,0 +1,20 @@
+# Build output
+build/
+dist/
+*.egg-info/
+*.so
+*.o
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Profiler reports (large; keep summaries in docs/LEARNING.md instead)
+*.ncu-rep
+*.nsys-rep
+*.sqlite
+
+# Personal agent notes
+CLAUDE.local.md
